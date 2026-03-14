@@ -11,10 +11,10 @@
       rel="stylesheet"
       integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
       crossorigin="anonymous"
-    />
+    />git
 
     
-
+git
     <!-- font Awesome Cdn -->
          <!-- Font Awesome Link -->
     <link rel="stylesheet" 
@@ -75,6 +75,9 @@
             <input class="form-control me-2" type="text" placeholder="Search" />
             <button class="btn btn-primary mine" type="button">Search</button>
           </form>
+          <button id="theme-toggle" type="button" aria-pressed="false">
+            Dark Green / White
+          </button>
         </div>
       </div>
     </nav>
@@ -706,9 +709,19 @@
           <p>Designed By <a href="#">AB Coding</a></p>
         </div>
         <div class="copyright">
-          <p>&copy;copyright AB Coding. All Rights Reserved</p>
+          <p>&copy; 2026 AB Coding. All Rights Reserved</p>
         </div>
     </footer>
+
+    <script>
+      const themeToggleButton = document.getElementById("theme-toggle");
+
+      themeToggleButton.addEventListener("click", () => {
+        document.body.classList.toggle("dark-theme");
+        const isDarkTheme = document.body.classList.contains("dark-theme");
+        themeToggleButton.setAttribute("aria-pressed", String(isDarkTheme));
+      });
+    </script>
 
   </body>
 </html>
