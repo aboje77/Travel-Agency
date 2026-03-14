@@ -138,7 +138,7 @@
 }
 
 .home .content a:hover{
-    background: #ffa500;
+    background: #007bff;
     color: white;
 }
 
@@ -418,4 +418,92 @@
 .mybar{
     background-color: green !important;
     color: pink !important;
+}
+
+/* Theme Toggle Button */
+#theme-toggle {
+    margin-left: 15px;
+    padding: 8px 16px;
+    border: 2px solid #006400;
+    border-radius: 20px;
+    background: #006400;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+    white-space: nowrap;
+}
+
+#theme-toggle:hover {
+    background: #004d00;
+    border-color: #004d00;
+}
+
+/* Dark Green / White Theme */
+body.dark-theme {
+    background-color: #006400 !important;
+    color: white !important;
+}
+
+body.dark-theme nav {
+    background-color: #004d00 !important;
+}
+
+body.dark-theme .nav-item .nav-link {
+    color: white !important;
+}
+
+body.dark-theme .nav-item .nav-link:hover {
+    background: white !important;
+    color: #006400 !important;
+}
+
+body.dark-theme #logo {
+    color: white !important;
+}
+
+body.dark-theme .book,
+body.dark-theme .services,
+body.dark-theme .about,
+body.dark-theme #footer {
+    background: #004d00 !important;
+    color: white !important;
+}
+
+body.dark-theme .book .card,
+body.dark-theme .packages .card,
+body.dark-theme .gallery .card,
+body.dark-theme .about .card {
+    background: #005700 !important;
+    color: white !important;
+}
+
+body.dark-theme .main-text h1,
+body.dark-theme .main-txt h1,
+body.dark-theme .about h2,
+body.dark-theme .about p,
+body.dark-theme .packages .card .card-body h3,
+body.dark-theme .packages .card .card-body p,
+body.dark-theme #footer h1,
+body.dark-theme #footer p {
+    color: white !important;
+}
+
+body.dark-theme .book form input,
+body.dark-theme .book form textarea {
+    background: #005700 !important;
+    color: white !important;
+}
+
+body.dark-theme #theme-toggle {
+    background: white !important;
+    color: #006400 !important;
+    border-color: white !important;
+}
+
+body.dark-theme #theme-toggle:hover {
+    background: #e0e0e0 !important;
+    color: #004d00 !important;
 }
